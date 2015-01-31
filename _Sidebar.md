@@ -1,1 +1,1 @@
-[Day1]()
+[Day1](План-маршрута#day-1-keila-joa---haapsalu-90km)
