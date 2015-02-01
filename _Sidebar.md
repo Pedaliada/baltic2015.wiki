@@ -1,3 +1,5 @@
 * [Day1/Keila-Joa-Haapsalu](План-маршрута#day-1-keila-joa---haapsalu-90km)
 * [Day2/Haapsalu-Parnu](План-маршрута#day-2-haapsalu---parnu-110km)
 * [Day3/Parnu-HalfwaytoRiga](План-маршрута#day-3-parnu---halfway-to-riga-115km)
+* [Day4/Tuja-Jurmala](План-маршрута#day-4-tuja---jurmala-100km)
+* [Day5/Riga](План-маршрута#day-5-relax-1)
