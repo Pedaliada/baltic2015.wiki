@@ -6,3 +6,6 @@
 * [Day6/Рига-Мазирбе](План-маршрута#day-6-riga-mazirbe-140km)
 * [Day7/Мазирбе-Павилоста](План-маршрута#day-7-mazirbe---pavilosta)
 * [Day8/Pavilosta-Palanga](План-маршрута#day-8-pavilosta---palanga-130km)
+* [Day9/Palanga-Klaipeda](План-маршрута#day-9-relax-2)
+* [Day10/Palanga-Rybachy](План-маршрута#day-10-palanga---rybachy-100km)
+* [Day11/Rybachy-Kaliningrad](План-маршрута#day-11-rybachy---kaliningrad-65km)
