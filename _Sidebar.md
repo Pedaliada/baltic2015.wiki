@@ -3,3 +3,6 @@
 * [Day3/Parnu-HalfwaytoRiga](План-маршрута#day-3-parnu---halfway-to-riga-115km)
 * [Day4/Tuja-Jurmala](План-маршрута#day-4-tuja---jurmala-100km)
 * [Day5/Riga](План-маршрута#day-5-relax-1)
+* [Day6/Рига-Мазирбе](План-маршрута#day-6-riga-mazirbe-140km)
+* [Day7/Мазирбе-Павилоста](План-маршрута#day-7-mazirbe---pavilosta)
+* [Day8/Pavilosta-Palanga](План-маршрута#day-8-pavilosta---palanga-130km)
